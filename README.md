@@ -67,7 +67,6 @@
 
 <!-- ACTIVITY:START -->
 - ✨ Created a new branch in [`AminodinAkbari/nextjs-portfolio`](https://github.com/AminodinAkbari/nextjs-portfolio)
-- ✨ Created a new branch in [`AminodinAkbari/AminodinAkbari`](https://github.com/AminodinAkbari/AminodinAkbari)
 <!-- ACTIVITY:END -->
 
 ---
